@@ -1,4 +1,4 @@
-<!-- cover -->
+<p align="center"><a href="https://tikiapi.com"><img src="https://raw.githubusercontent.com/tikiapi/tikiapi-python/main/.github/assets/banner-light.webp" alt="TikiAPI for Python: cheaper video generation API" width="100%"></a></p>
 
 # TikiAPI Python library
 
