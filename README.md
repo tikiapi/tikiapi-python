@@ -18,7 +18,7 @@ with a sync and an async client, waits for results for you and retries safely.
 pip install tikiapi
 ```
 
-You need Python 3.9 or newer. Get a key in your dashboard at [tikiapi.com](https://tikiapi.com) and set it:
+You need Python 3.10 or newer. Get a key in your dashboard at [tikiapi.com](https://tikiapi.com) and set it:
 
 ```bash
 export TIKIAPI_API_KEY="tk_live_..."
